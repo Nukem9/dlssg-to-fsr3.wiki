@@ -1,0 +1,5 @@
+Install by placing files inside `Hogwarts Legacy\Phoenix\Binaries\Win64`. No reports about artifacts
+
+Wont work on Jack Sparrow version of the game, crashes after short time. Compatible only with newest official update.
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
