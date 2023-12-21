@@ -1,0 +1,1 @@
+Reported to work without issues, except for DLDSR. When DLDSR is enabled, artifacts is visible and game might crash with fast mouse movements.
