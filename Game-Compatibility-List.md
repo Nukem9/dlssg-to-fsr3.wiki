@@ -5,7 +5,7 @@
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
 | Cyberpunk 2077              | 2.1     | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
-| The Witcher 3 NextGen       | 4.04    | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | Looks like no issues / reported artifacts and crashing when using DLDSR |
+| The Witcher 3 NextGen       | 4.04    | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | Garbled UI even without any upscale enabled            |
 | Alan Wake 2                 | 1.0.13  | 0.5         | nvngx.dll method       | ✅     | ✅          | Ghosting around player character in DLSS upscale mode. To fix the ghosting in Alan Wake 2 with FSR3 frame gen enabled, you have to set m_bLensDistortion to false in AppData\Local\Remedy\AlanWake2\renderer.ini |
 | Spider-Man: Miles Morales   | v1.1130.0.0  | 0.5    | DLSSTweaks ini method  | ✅     | ❓ | Looks like no issues                          |
