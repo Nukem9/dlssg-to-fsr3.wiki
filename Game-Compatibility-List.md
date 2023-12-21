@@ -2,7 +2,7 @@
 ❓ - not reported or not possible to check (lack of HDR display etc)
 ❌ - reported not working
 
-| Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                          |
+| Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
 | Cyberpunk 2077              | 2.1     | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | The Witcher 3 NextGen       | 4.04    | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | Looks like no issues / reported artifacts and crashing when using DLDSR |
