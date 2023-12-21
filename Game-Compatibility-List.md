@@ -2,9 +2,9 @@
 ❓ - not reported or not possible to check (lack of HDR display etc)
 ❌ - reported not working
 
-| Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Other issues                                           |
+| Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                          |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
-| Cyberpunk 2077              | 2.1     | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | Ghosting/artifact line at the bottem of the screen when driving fast, reported no ghosting when using no upscale/FSR2 upscale instead of DLSS, can be issue of DLSS upscale or FG bug |
+| Cyberpunk 2077              | 2.1     | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | The Witcher 3 NextGen       | 4.04    | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | Looks like no issues / reported artifacts and crashing when using DLDSR |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | Garbled UI even without any upscale enabled            |
 | Alan Wake 2                 | 1.0.13  | 0.5         | nvngx.dll method       | ✅     | ✅          | Ghosting around player character in DLSS upscale mode. To fix the ghosting in Alan Wake 2 with FSR3 frame gen enabled, you have to set m_bLensDistortion to false in AppData\Local\Remedy\AlanWake2\renderer.ini |
