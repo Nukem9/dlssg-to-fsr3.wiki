@@ -2,4 +2,4 @@ Ghosting/artifact line at the bottom of the screen when driving fast. Looks like
 
 Most visible with low base frame rate (30-50 FPS), less noticeable >60 FPS base frame rate. 
 
-[Return to Game List.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
