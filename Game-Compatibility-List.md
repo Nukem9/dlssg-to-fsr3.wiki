@@ -26,3 +26,4 @@
 | ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.7 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
 | DESORDRE                    | ❓ | 0.50, 0.60, 0.70 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
 | Elden Ring                  | ❓ | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
+| Layers of Fear Remastered   | ❓ | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Layers-of-Fear-Remastered) |
