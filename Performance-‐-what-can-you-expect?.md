@@ -37,4 +37,4 @@ Alan Wake 2: raster profile high, medium RT profile. DLSS Quality.
 | With FG:    | 65 FPS |
 | Uplift:     | **80%** |
 
-It seems that the lower base FPS the higher is the boost. AW2 using demanding settings boosted from 36 FPS by 80%. Using lighter settings or looking at R&C Rift Apart, with pre-FG fps ~70 FPS and higher the boost is a bit under 70%. But such low base as 36 FPS will not provide good gaming experience due to increased latency. 
+It seems that the lower base FPS the higher is the boost. AW2 using demanding settings boosted from 36 FPS by 80%. Using lighter settings or looking at R&C Rift Apart, with pre-FG fps ~70 FPS and higher the boost is a bit under 70%. But such low base as 36 FPS will not provide good gaming experience due to increased latency. It will be better to drop 2-3 settings down, get to ~55 base FPS and only then consider enabling FG.
