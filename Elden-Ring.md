@@ -1,3 +1,4 @@
-Reported to work with the DLSS FG mod. You you are basically modding a mod. YMMV.
+Reported to work with the DLSS FG mod. You you are basically modding a mod. YMMV. To install place this mod files here:
+![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/86913474/33058cac-3a4f-4166-827e-a8554e4428ca)
 
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
