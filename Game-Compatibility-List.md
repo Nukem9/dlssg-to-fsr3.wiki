@@ -23,6 +23,6 @@
 | Jusant                      | v1.02.1431188 | 0.60 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jusant) |
 | HITMAN 3                    | 3.170.1 | 0.60 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | The Talos Principle 2       | 1.0.2 | 0.60 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
-| ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.7 | ❓ | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
+| ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.7 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
 | DESORDRE                    | ❓ | 0.50, 0.60, 0.70 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
 | Elden Ring                  | ❓ | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
