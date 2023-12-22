@@ -24,3 +24,4 @@
 | HITMAN 3                    | 3.170.1 | 0.60 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | The Talos Principle 2       | 1.0.2 | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
 | ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.7 | ❓ | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
+| DESORDRE                    | ❓ | 0.50, 0.60, 0.70 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
