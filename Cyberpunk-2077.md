@@ -2,4 +2,11 @@ Ghosting/artifact line at the bottom of the screen when driving fast. Looks like
 
 Most visible with low base frame rate (30-50 FPS), less noticeable >60 FPS base frame rate. 
 
+If you have CP2077 from EPIC Store you have to disable or remove overlay:
+
+`Overlay is the problem`
+`turn off or remove:`
+`C:\Program Files (x86)\Epic Games\Launcher\Portal\Extras\Overlay`
+`C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d`
+
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
