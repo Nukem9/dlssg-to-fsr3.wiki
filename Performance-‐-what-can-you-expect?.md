@@ -16,7 +16,7 @@ The Witcher 3 NextGen: all raster and RT settings set to max. DLSS Quality.
 | With FG:    | 95 FPS |
 | Uplift:     | **76%** |
 
-Ratchet & Clank: Rift Apart: all raster and RT settings set to max. No DLSS, DLAA AA.
+Ratchet & Clank: Rift Apart: all raster and RT settings set to max. No DLSS, DLAA AA enabled.
 | Option      | Value  |
 |-------------|--------|
 | Without FG: | 68 FPS  |
