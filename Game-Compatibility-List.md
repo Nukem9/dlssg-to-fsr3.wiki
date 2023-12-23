@@ -4,14 +4,14 @@
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
-| 3DMark DLSS3 Benchmark        | 1.0.6.1 (latest)      | 0.70         | nvngx.dll method            | ❓     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
+| 3DMark DLSS3 Benchmark        | 1.0.6.1 (latest)      | 0.70         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
 | A Plague Tale: Requiem      | 1.06 (latest)    | 0.50   | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50         | both methods      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
 | Cyberpunk 2077              | 2.1 (latest)     | 0.60, 0.70    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.50 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
 | DESORDRE                    | 1.3.6.b (latest) | 0.50, 0.60, 0.70 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
 | Dying Light 2               | ❓      | 0.50         | both methods            | ❌/❓   | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
-| Elden Ring                  | Latest | 0.50, 0.60, 0.70 | nvngx.dll method | ✅ | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
+| Elden Ring                  | 1.10 (latest) | 0.50, 0.60, 0.70 | nvngx.dll method | ✅ | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
 | HITMAN 3                    | 3.170.1 | 0.60 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | ✅     | 0.41, 0.50  | both methods  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
 | ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.70 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
