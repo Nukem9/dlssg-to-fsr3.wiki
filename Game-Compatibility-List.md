@@ -18,6 +18,7 @@
 | Layers of Fear Remastered   | ❓ | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Layers-of-Fear-Remastered) |
 | Lords of The Fallen | v1.1.414 | 0.7 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
 | Microsoft Flight Simulator 2020 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Microsoft-Flight-Simulator-2020) |
+| Need for Speed Unbound | Vol 5 | 0.70     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
 | Portal RTX / Prelude        | ❓      | 0.5         | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal-RTX---Portal-Prelude) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.5         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Slender: The Arrival        | newest  | 0.41       | DLSSTweaks ini method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Slender:-The-Arrival) |
