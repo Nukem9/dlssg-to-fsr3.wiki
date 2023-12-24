@@ -15,7 +15,7 @@
 | HITMAN 3                    | 3.170.1 | 0.60 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | ✅     | 0.41, 0.50  | both methods  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
 | ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.70 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
-| Jusant                      | v1.02.1431188 | 0.60 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jusant) |
+| Jusant                      | v1.02.1431188/v1.04 (xbox store) | 0.60, 0.80 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jusant) |
 | Layers of Fear Remastered   | ❓ | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Layers-of-Fear-Remastered) |
 | Lords of The Fallen | v1.1.414 | 0.70 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
 | Microsoft Flight Simulator 2020 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Microsoft-Flight-Simulator-2020) |
