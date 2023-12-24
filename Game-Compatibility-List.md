@@ -30,3 +30,4 @@
 | The Talos Principle 2       | 1.0.2 | 0.60 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
 | The Witcher 3 NextGen       | 4.04 (latest)    | 0.60, 0.70       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.50 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
+| Deathloop   | Epic Games | 0.8 | both methods | ❌     | ❌ |  |
