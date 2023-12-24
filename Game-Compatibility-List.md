@@ -23,6 +23,7 @@
 | Need for Speed Unbound | Vol 5 | 0.70-80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
 | Portal RTX / Prelude        | ❓      | 0.50         | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal-RTX---Portal-Prelude) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.80         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
+| RoboCop - Rogue City        | ✅ | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Slender: The Arrival        | newest  | 0.41       | DLSSTweaks ini method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Slender:-The-Arrival) |
 | Spider-Man Remastered       | v2.1012.0.0 (latest)  | 0.50-0.80   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
 | Spider-Man: Miles Morales   | v1.1130.0.0  | 0.70-0.80  | DLSSTweaks ini method  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man:-Miles-Morales) |
