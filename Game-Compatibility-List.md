@@ -8,6 +8,7 @@
 | A Plague Tale: Requiem      | 1.06 (latest)    | 0.50   | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50-0.80        | both methods      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
 | Cyberpunk 2077              | 2.1 (latest)     | 0.50-0.80    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
+| Deathloop   | Epic Games / Xbox Store | 0.8 | both methods | ❌     | ❌ |  |
 | Deliver Us Mars             | newest (epic store)  | 0.50 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
 | DESORDRE                    | ✅ | 0.50-0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
 | Dying Light 2               | ❓      | 0.50         | both methods            | ❌/❓   | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
@@ -32,4 +33,3 @@
 | The Talos Principle 2       | 1.0.2 | 0.60 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
 | The Witcher 3 NextGen       | 4.04 (latest)    | 0.60-0.80       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.50 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
-| Deathloop   | Epic Games / Xbox Store | 0.8 | both methods | ❌     | ❌ |  |
