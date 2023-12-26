@@ -14,6 +14,7 @@
 | Dying Light 2               | ❓      | 0.50         | both methods            | ❌/❓   | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
 | Elden Ring                  | 1.10 (latest) | 0.50-0.80 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
 | Forza Horizon 5 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
+| Fort Solis               | ✅ | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Ghostrunner 2               | ✅ | 0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner2) |
 | HITMAN 3                    | 3.170.1 | 0.60 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | ✅     | 0.41-0.80  | both methods  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
