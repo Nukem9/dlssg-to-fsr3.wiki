@@ -24,7 +24,7 @@
 | Lords of The Fallen | v1.1.414 | 0.70-0.80 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
 | Microsoft Flight Simulator 2020 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Microsoft-Flight-Simulator-2020) |
 | Need for Speed Unbound | Vol 5 | 0.70-80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
-| Portal RTX / Prelude        | ❓      | 0.50         | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal-RTX---Portal-Prelude) |
+| Portal: Prelude RTX | ❓      | 0.50, 0.80         | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal:-Prelude-RTX) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.80         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Remnant 2        | ✅ | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | RoboCop - Rogue City        | ✅ | 0.80 | nvngx.dll method | ✅ | ❓ |  |
