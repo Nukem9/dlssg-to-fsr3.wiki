@@ -8,7 +8,7 @@ If you have CP2077 from EPIC Store framegen might not be available to turn on, i
 
 `C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d`
 
-Installation (steam version) :
+Installation (steam version):
 `\steamapps\common\Cyberpunk 2077\bin\x64\`
 
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
