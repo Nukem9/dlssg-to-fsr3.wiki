@@ -42,3 +42,4 @@
 | Elden Ring                  | 1.10 (latest) | 0.50-0.80 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
 | Ghostrunner 2               | 0.40183.400 (latest) | 0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner2) |
 | Lords of The Fallen | v1.1.414 (latest) | 0.70-0.80 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
+| Red Dead Redemption 2| 1436.28 | 0.80 | nvngx.dll method | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/rdr2) |
