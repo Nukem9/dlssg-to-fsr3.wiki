@@ -1,1 +1,2 @@
 Works with PureDarks's DLSS Frame Generation mod, UI will flicker since is not a native implementation, just drop this mod's file in the folder with the game's .exe
+Make sure to run the game in DX12 and not Vulkan.
