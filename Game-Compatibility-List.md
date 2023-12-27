@@ -11,7 +11,7 @@
 | Bright Memory: Infinite | ❓   | ❓         | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Bright-Memory:-Infinite) |
 | Cyberpunk 2077              | 2.1 (latest)     | 0.50-0.80    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.50 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
-| DESORDRE                    | 1.3.6.b (latest) | 0.50-0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
+| DESORDRE                    | 1.3.7 (latest) | 0.50-0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
 | Dying Light 2               | ❓      | 0.50-0.80          | both methods            | ❌/❓   | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
 | Forza Horizon 5 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 1.2 | 0.80 | nvngx.dll method | ✅ | ❓ |  |
