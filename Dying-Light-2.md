@@ -12,6 +12,8 @@ Getting the mod to work is a bit tedious but doable, it will take about 5 minute
 
 5. Launch the game, in the video options you should have the frame generation option, turn it on, it might crash the first time you turn it on but then it won't happen again.
 
-[Gif demonstrating frames gains](https://cdn.discordapp.com/attachments/447416351162892289/1189928485041492130/Dying_Light_2_Stay_Human_2023.12.28_-_13.04.01.05.DVR-00.02.35.735-00.02.48.997_1.gif)
+[Video Tutorial](https://streamable.com/btg0lg)
+
+
 
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
