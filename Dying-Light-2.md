@@ -12,6 +12,6 @@ Getting the mod to work is a bit tedious but doable, it will take about 5 minute
 
 5. Launch the game, in the video options you should have the frame generation option, turn it on, it might crash the first time you turn it on but then it won't happen again.
 
-![image](https://samuele.site/rdr/dwnl/dl2.gif)
+[Gif demonstrating frames gains](https://samuele.site/rdr/dwnl/dl2.gif)
 
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
