@@ -1,0 +1,1 @@
+When selecting DLSS FG, the game will allow you to change the option and prompts you to restart, otherwise it will not enable. However, upon restart, it is again disabled. Changing the configuration file to read-only did not affect this and the game's frame generation setting does not follow the configuration file. Must be some other check going on. 
