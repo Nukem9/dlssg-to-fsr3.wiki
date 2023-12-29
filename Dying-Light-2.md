@@ -14,6 +14,6 @@ Getting the mod to work is a bit tedious but doable, it will take about 5 minute
 
 [Video Tutorial](https://streamable.com/btg0lg)
 
-
+Sometimes users experience frame duplication instead of frame generation, not clear why yet.
 
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
