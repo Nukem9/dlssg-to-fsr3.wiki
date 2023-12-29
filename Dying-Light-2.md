@@ -10,7 +10,7 @@ Getting the mod to work is a bit tedious but doable, it will take about 5 minute
 
 4,5. Windows will most likely detect the file as a threat, in order to download it or use it you need to [disable Real-Time Protection from Windows Defender](https://support.microsoft.com/en-us/windows/turn-off-defender-antivirus-protection-in-windows-security-99e6004f-c54c-8509-773c-a4d776b77960). If you don't trust the file, you can execute an Anti-Virus scan with 3rd parties softwares such as Malwarebytes
 
-5. Launch the game, in the video options you should have the frame generation option, turn it on, it might crash and may require dlss enabled to work.
+5. Launch the game, in the video options you should have the frame generation option, turn it on, it might crash and also required driver update min 546.33.
 
 [Video Tutorial](https://streamable.com/btg0lg)
 
