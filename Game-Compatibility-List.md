@@ -13,7 +13,7 @@
 | Deliver Us Mars             | newest (epic store)  | 0.50 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
 | DESORDRE                    | 1.3.7 (latest) | 0.50-0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
 | Dying Light 2               | 1.14 (latest)      | 0.80          | DLSSTweaks method + Spoofer Injection            | ✅/❓   | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
-| Forza Horizon 5 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
+| Forza Horizon 5 | latest (xbox app/steam)   | 0.80        | both methods                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 1.2 | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | HITMAN 3                    | 3.170.1 | 0.60-0.80  | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | 1145908 (latest)     | 0.41-0.80  | both methods  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
