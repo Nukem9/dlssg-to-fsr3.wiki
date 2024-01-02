@@ -1,6 +1,9 @@
 ✅ - reported as working
 ❓ - not reported or not possible to check (lack of HDR display etc)
 ❌ - reported not working
+
+[Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay)
+
 <h1>Official DLSSFG implementation</h1>
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
