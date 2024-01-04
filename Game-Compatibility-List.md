@@ -1,6 +1,4 @@
-✅ - reported as working
-❓ - not reported or not possible to check (lack of HDR display etc)
-❌ - reported not working
+✅ - reported as working /❓- not reported or not possible to check (lack of HDR display etc) / ❌ - reported not working
 
 [Enabling Frame Generation](https://github.com/Nukem9/dlssg-to-fsr3/issues/15)  
 Ensure you have the latest version of your game (highly recommended)
