@@ -1,10 +1,16 @@
 ✅ - reported as working /❓- not reported or not possible to check (lack of HDR display etc) / ❌ - reported not working
+  
+  
+Prerequisites:
+- [Enabling Frame Generation](https://github.com/Nukem9/dlssg-to-fsr3/issues/15)  
+- Ensure you have the latest version of your game (highly recommended)
+- [Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay)
 
-[Enabling Frame Generation](https://github.com/Nukem9/dlssg-to-fsr3/issues/15)  
-Ensure you have the latest version of your game (highly recommended)
-
-[Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay)
-
+Miscellaneous:
+- In most cases, if available, choosing DLAA (instead of DLSS) minimizes (but not avoids) artifacts or ghosting in-game.
+- If your game suddenly crashes, install [HWiNFO](https://www.hwinfo.com/download/) and check that the resolution and your graphic settings ingame do not exceed your graphics card's VRAM.
+  
+  
 <h1>Official DLSSFG implementation</h1>
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
