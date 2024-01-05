@@ -7,7 +7,7 @@ Prerequisites:
 - [Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay)
 
 Miscellaneous:
-- In most cases, if available, choosing DLAA (instead of DLSS) minimizes (but not avoids) artifacts or ghosting in-game.
+- In most cases, if DLAA is available, choosing DLAA (instead of DLSS) with the DLSSFG mod minimizes (but does not avoid) artifacts or ghosting in-game.
 - If your game suddenly crashes, install [HWiNFO](https://www.hwinfo.com/download/) and check that the resolution and your graphic settings ingame do not exceed your graphics card's VRAM.
   
   
