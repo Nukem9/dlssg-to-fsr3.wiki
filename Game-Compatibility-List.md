@@ -4,7 +4,7 @@
 Prerequisites:
 - [Enabling Frame Generation](https://github.com/Nukem9/dlssg-to-fsr3/issues/15) (mandatory)
 - Ensure you have the latest version of your game (highly recommended)
-- Disable overlays if you are using any, such as MSI Afterburner, RTSS, FPS counter, Steam overlay, GeForce Experience, etc.
+- Disable overlays if you are using any, such as MSI Afterburner, RTSS, Steam overlay, GeForce Experience, etc.
 - [Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay)
 
 Miscellaneous:
