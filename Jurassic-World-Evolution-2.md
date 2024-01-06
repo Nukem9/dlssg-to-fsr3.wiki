@@ -12,8 +12,9 @@ Getting the mod to work is a bit tedious but doable, it will take about 5 minute
 
 5. Launch the game, in the video options you should have the frame generation option, turn it on, it might crash on first try but then it should be fine and also required driver update min 546.33.
 
-if you experience constant crashes, try manually adding dll path override for nvngx_dlssg->dlssg wrapper in dlss tweaks
-  
+if you experience constant crashes, try manually adding dll path override for nvngx_dlssg->dlssg wrapper in dlss tweaks.
   
 Miscellaneous:
 https://www.jurassicworldevolution2.com/update-notes
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
