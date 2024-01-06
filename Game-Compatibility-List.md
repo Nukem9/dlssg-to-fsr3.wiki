@@ -35,6 +35,7 @@ Miscellaneous:
 | Need for Speed Unbound | Vol 5 | 0.70-0.80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.80         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Remnant 2        | 400,313 (latest) | 0.80 | nvngx.dll method | ✅ | ❓ |  |
+| Returnal        | April 25th Patch (11083317)   | 0.81       | both methods        | ❌ |   ❌  | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Returnal) |
 | RoboCop - Rogue City        | Ptach #03 (latest)| 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Slender: The Arrival        | newest  | 0.41       | DLSSTweaks ini method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Slender:-The-Arrival) |
 | Spider-Man Remastered       | v2.1012.0.0 (latest)  | 0.50-0.80   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
