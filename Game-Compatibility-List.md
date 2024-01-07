@@ -32,6 +32,7 @@ Miscellaneous:
 | Jurassic World Evolution 2                      | 1.9.0 (latest) | 0.80 | DLSSTweaks method + Spoofer Injection | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jurassic-World-Evolution-2) |
 | Jusant                      | v1.02.1431188/v1.04 (xbox store) | 0.60-0.80 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jusant) |
 | Layers of Fear Remastered   | 1.6.1 | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Layers-of-Fear-Remastered) |
+| Marvel's Midnight Suns        | June 2023 Update   | 0.81       | both methods        | ❌ |   ❌  | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Marvel's-Midnight-Suns) |
 | Microsoft Flight Simulator 2020 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Microsoft-Flight-Simulator-2020) |
 | Need for Speed Unbound | Vol 5 | 0.70-0.80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.80         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
