@@ -23,7 +23,7 @@ Miscellaneous:
 | Cyberpunk 2077              | 1.61 and later     | 0.50-0.80    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.81 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
 | DESORDRE                    | 1.3.7 (latest) | 0.50-0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
-| Dying Light 2               | 1.14 (latest)      | 0.90          | Universal, dll_version| ✅  | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
+| Dying Light 2               | 1.14 (latest)      | 0.90          | Universal, version.dll| ✅  | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
 | Forza Horizon 5 | latest (xbox app/steam)   | 0.80        | both methods                       | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 1.2 | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | HITMAN 3                    | 3.170.1 | 0.60-0.80  | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
@@ -37,7 +37,7 @@ Miscellaneous:
 | Need for Speed Unbound | Vol 5 | 0.70-0.80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.80         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Remnant 2        | 400,313 (latest) | 0.80 | nvngx.dll method | ✅ | ❓ |  |
-| Returnal        | April 25th Patch (11083317)   | 0.90       | universal       | ✅ |   ❓  | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Returnal) |
+| Returnal        | April 25th Patch (11083317)   | 0.90       | universal, version.dll       | ✅ |   ❓  | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Returnal) |
 | RoboCop - Rogue City        | Ptach #03 (latest)| 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Slender: The Arrival        | newest  | 0.41       | DLSSTweaks ini method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Slender:-The-Arrival) |
 | Spider-Man Remastered       | v2.1012.0.0 (latest)  | 0.50-0.80   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
