@@ -2,4 +2,7 @@
 
 ingame HUD is doubling so we recommend to deactivate croshair in "Options > HUD"
 
+![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/789b24bf-0d3f-480d-a086-ec04acf1c68f)
+
+
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
