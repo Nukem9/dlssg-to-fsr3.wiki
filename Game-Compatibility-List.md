@@ -28,7 +28,7 @@ Miscellaneous:
 | Fort Solis               | 1.2 | 0.90 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Fort-Solis) |
 | HITMAN 3                    | 3.170.1 | 0.60-0.80  | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | 1145908 (latest)     | 0.41-0.90  | both methods  | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
-| ICARUS                      | REV. 2.1.10.118570-SHIPPING-HYPATIA | 0.70-0.80  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
+| ICARUS                      | REV. 2.13.118586-SHIPPING-HYPATIA | 0.70-0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
 | Jurassic World Evolution 2                      | 1.9.0 (latest) | 0.80 | DLSSTweaks method + Spoofer Injection | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jurassic-World-Evolution-2) |
 | Jusant                      | v1.02.1431188/v1.04 (xbox store) | 0.60-0.80 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jusant) |
 | Layers of Fear Remastered   | 1.6.1 | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Layers-of-Fear-Remastered) |
