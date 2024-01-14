@@ -39,7 +39,7 @@ Miscellaneous:
 | Remnant 2        | 400,313 (latest) | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Returnal        | April 25th Patch (11083317)   | 0.90       | universal, version.dll       | ✅ |   ❓  |  |
 | RoboCop - Rogue City        | Ptach #03 (latest)| 0.80 | nvngx.dll method | ✅ | ❓ |  |
-| Sackboy: A Big Adventure        | March 30th Patch | 0.90 | universal, winhttp.dll | ✅ | ❓ |  |
+| Sackboy: A Big Adventure        | March 30th Patch | 0.90 | universal, winhttp.dll | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Sackboy:-A-Big-Adventure) |
 | Slender: The Arrival        | newest  | 0.41       | DLSSTweaks ini method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Slender:-The-Arrival) |
 | Spider-Man Remastered       | v2.1012.0.0 (latest)  | 0.50-0.80   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
 | Spider-Man: Miles Morales   | v1.1130.0.0 and later  | 0.70-0.81  | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man:-Miles-Morales) |
