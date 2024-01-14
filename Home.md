@@ -1,7 +1,5 @@
 Welcome to the dlssg-to-fsr3 wiki!
 
-Prompt about mod successfully loading was removed from version 0.60 onward. 
-
 **From version 0.9 Universal onward it should be possible to enable frame gen for "stubborn games" that explicitly check for RTX 4000 series GPU.**
 
 Here you can check what games were reported by users, and what can you expect: [Click!](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
