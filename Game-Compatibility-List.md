@@ -6,7 +6,7 @@ Prerequisites:
 - Ensure you have the latest version of your game (highly recommended)
 - Disable overlays if you are using any, such as MSI Afterburner, RTSS, Steam overlay, GeForce Experience, etc.
 
-(Outdated if you are using v0.90:
+(Outdated if you are using v0.90 and up:
 [Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay))
 
 Miscellaneous:
