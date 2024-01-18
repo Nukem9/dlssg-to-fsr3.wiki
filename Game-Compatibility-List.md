@@ -56,6 +56,7 @@ Miscellaneous:
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
+| Assassin's Creed Mirage| latest | 0.90 | nvngx.dll method | ✅     | ❓ | |
 | Elden Ring                  | 1.10 (latest) | 0.50-0.80 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
 | Ghostrunner 2               | 0.40183.400 (latest) | 0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
 | Lies of P                      | 1.4.0.0 (latest) | 0.80 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/lies-of-p) |
