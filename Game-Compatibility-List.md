@@ -58,7 +58,7 @@ Miscellaneous:
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
 | Assassin's Creed Mirage| latest | 0.90 | nvngx.dll method | ✅     | ❓ | |
 | Elden Ring                  | 1.10 (latest) | 0.50-0.80 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
-| Ghostrunner 2               | 0.40183.400 (latest) | 0.80 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
+| Ghostrunner 2               | 0.40183.400 (latest) | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
 | Lies of P                      | 1.4.0.0 (latest) | 0.80 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/lies-of-p) |
 | Lords of The Fallen | v1.1.414 (latest) | 0.70-0.80 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
 | Portal: Prelude RTX | RTX Remix Version: v1.9.3 (latest) | 0.50-0.80          | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal:-Prelude-RTX) |
