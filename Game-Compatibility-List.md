@@ -51,6 +51,7 @@ Miscellaneous:
 | The Witcher 3 NextGen       | 4.04 (latest)    | 0.60-0.80       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.50 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
 | Witchfire | latest | 0.90 | nvngx.dll method | ✅     | ❓ |  |
+| Like a Dragon 8: Infinite Wealth | latest | 0.90 | both methods | ✅     | ✅ |  |
 
 <h1>Unofficial DLSSFG implementation</h1>
 
