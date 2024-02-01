@@ -63,4 +63,4 @@ Miscellaneous:
 | Lies of P                      | 1.4.0.0 (latest) | 0.80 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/lies-of-p) |
 | Lords of The Fallen | v1.1.414 (latest) | 0.70-0.80 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
 | Portal: Prelude RTX | RTX Remix Version: v1.9.3 (latest) | 0.50-0.80          | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal:-Prelude-RTX) |
-| Red Dead Redemption 2| 1436.28 | 0.80 | nvngx.dll method | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/rdr2) |
+| Red Dead Redemption 2| 1436.28 | 0.80 | nvngx.dll method | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Red-Dead-Redemption-2) |
