@@ -5,6 +5,7 @@ https://store.steampowered.com/news/app/1716740/view/4064004100620219002
 
 
 `OUTDATED`
+
 `Looks to be okay, but both nvngx.dll and dlsstweaks method can crash when travelling between planets.`
 `Crashes are much less frequent if any form of upscaling is disabled.`
 
