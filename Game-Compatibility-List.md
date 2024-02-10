@@ -18,7 +18,7 @@ Miscellaneous:
 
 | Game                        | Game version tested | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
-| 3DMark DLSS3 Benchmark        | 1.0.6.1 (latest)      | 0.70-0.80         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
+| 3DMark DLSS3 Benchmark        | 1.0.6.1      | 0.70-0.80         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
 | A Plague Tale: Requiem      | 1.06     | 0.50-0.80    | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50-0.90        | both methods      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
 | Bright Memory: Infinite |  BuildID 9703838   | 0.41-0.90         | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Bright-Memory:-Infinite) |
@@ -47,7 +47,7 @@ Miscellaneous:
 | Spider-Man Remastered       | v2.1012.0.0   | 0.50-0.90   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
 | Spider-Man: Miles Morales   | v1.1130.0.0  | 0.70-0.91  | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man:-Miles-Morales) |
 | STAR WARS Jedi: Survivor    | 7.5     | 0.60-0.80       | DLSSTweaks ini method  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/STAR-WARS-Jedi:-Survivor) |
-| Starfield                   | newest  | 0.81-0.90         | both methods           | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Starfield) |
+| Starfield                   | | 0.81-0.90         | both methods           | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Starfield) |
 | The Talos Principle 2       | 1.0.2 | 0.60-0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
 | The Witcher 3 NextGen       | 4.04     | 0.60-0.90       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
