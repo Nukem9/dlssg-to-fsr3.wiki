@@ -1,4 +1,7 @@
+**Starfield got official FSR3 Support**
+![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/43890be7-989b-4c7c-93be-54c9a068ee95)
 
+https://store.steampowered.com/news/app/1716740/view/4064004100620219002
 
 
 `OUTDATED`
