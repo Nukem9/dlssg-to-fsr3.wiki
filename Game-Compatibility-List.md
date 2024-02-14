@@ -53,6 +53,7 @@ Miscellaneous:
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
 | Witchfire | | 0.90 | nvngx.dll method | ✅     | ❓ |  |
 | Like a Dragon 8: Infinite Wealth | | 0.90 | both methods | ✅     | ✅ |  |
+| banishers ghosts of new eden  | | 0.90 | both methods | ✅     | ✅ | 
 
 <h1>Unofficial DLSSFG implementation</h1>
 
