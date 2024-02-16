@@ -21,6 +21,7 @@ Miscellaneous:
 | 3DMark DLSS3 Benchmark        | 1.0.6.1      | 0.70-0.80         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
 | A Plague Tale: Requiem      | 1.06     | 0.50-0.80    | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50-0.90        | both methods      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
+| banishers ghosts of new eden  | | 0.90 | both methods | ✅     | ❓ | 
 | Bright Memory: Infinite |  BuildID 9703838   | 0.41-0.90         | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Bright-Memory:-Infinite) |
 | Cyberpunk 2077              | 1.61     | 0.50-0.90    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.81 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
@@ -35,6 +36,7 @@ Miscellaneous:
 | Jurassic World Evolution 2                      | 1.9.0  | 0.80 | DLSSTweaks method + Spoofer Injection | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jurassic-World-Evolution-2) |
 | Jusant                      | v1.02.1431188/v1.04 (xbox store) | 0.60-0.90 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jusant) |
 | Layers of Fear Remastered   | 1.6.1 | ❓ | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Layers-of-Fear-Remastered) |
+| Like a Dragon 8: Infinite Wealth | | 0.90 | both methods | ✅     | ✅ |  |
 | Marvel's Midnight Suns        | June 2023 Update   | 0.90       | universal, dbghelp.dll        | ✅ |   ✅  | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Marvel's-Midnight-Suns) |
 | Microsoft Flight Simulator 2020 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Microsoft-Flight-Simulator-2020) |
 | Need for Speed Unbound | Vol 5 | 0.70-0.80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
@@ -52,8 +54,6 @@ Miscellaneous:
 | The Witcher 3 NextGen       | 4.04     | 0.60-0.90       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
 | Witchfire | | 0.90 | nvngx.dll method | ✅     | ❓ |  |
-| Like a Dragon 8: Infinite Wealth | | 0.90 | both methods | ✅     | ✅ |  |
-| banishers ghosts of new eden  | | 0.90 | both methods | ✅     | ❓ | 
 
 <h1>Unofficial DLSSFG implementation</h1>
 
