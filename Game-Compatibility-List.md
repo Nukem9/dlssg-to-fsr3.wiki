@@ -62,6 +62,5 @@ Miscellaneous:
 | Assassin's Creed Mirage| | 0.90 | nvngx.dll method | ✅     | ❓ | |
 | Elden Ring                  | 1.10  | 0.50-0.90 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
 | Ghostrunner 2               | 0.40183.400  | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
-| Lies of P                      | 1.4.0.0  | 0.90 | both methods | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/lies-of-p) |
 | Portal: Prelude RTX | RTX Remix Version: v1.9.3  | 0.50-0.80          | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal:-Prelude-RTX) |
 | Red Dead Redemption 2| 1436.28 | 0.80 | nvngx.dll method | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Red-Dead-Redemption-2) |
