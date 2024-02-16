@@ -29,6 +29,7 @@ Miscellaneous:
 | Dying Light 2               | 1.14       | 0.90          | Universal, version.dll| ✅  | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
 | Forza Horizon 5 |xbox app/steam   | 0.90        | both methods                       | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 1.2 | 0.90 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Fort-Solis) |
+| Ghostrunner 2               | 0.40183.400  | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
 | HITMAN 3                    | 3.170.1 | 0.60-0.80  | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | 1145908      | 0.41-0.90  | both methods  | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
 | ICARUS                      | REV. 2.13.118586-SHIPPING-HYPATIA | 0.70-0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
@@ -59,8 +60,5 @@ Miscellaneous:
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
-| Assassin's Creed Mirage| | 0.90 | nvngx.dll method | ✅     | ❓ | |
 | Elden Ring                  | 1.10  | 0.50-0.90 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
-| Ghostrunner 2               | 0.40183.400  | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
-| Portal: Prelude RTX | RTX Remix Version: v1.9.3  | 0.50-0.80          | both methods            | ❌     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal:-Prelude-RTX) |
 | Red Dead Redemption 2| 1436.28 | 0.80 | nvngx.dll method | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Red-Dead-Redemption-2) |
