@@ -11,4 +11,6 @@ If you have CP2077 from EPIC Store framegen might not be available to turn on, i
 Installation (steam version):
 `\steamapps\common\Cyberpunk 2077\bin\x64\`
 
+Ghosting when driving cars appearing below car can be somewhat fixed by using this mod - https://www.nexusmods.com/cyberpunk2077/mods/13029?tab=description
+
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
