@@ -7,10 +7,6 @@ Prerequisites:
 - Disable overlays if you are using any, such as MSI Afterburner, RTSS, Steam overlay, GeForce Experience, etc. 
 (you can try to run tools after game is allready running)
 
-
-`(Outdated if you are using v0.90 and up:`
-`[Using the Epic Game Store Launcher for your games? Delete the overlay for the frame generation to work.](https://github.com/Nukem9/dlssg-to-fsr3/wiki/EGS-overlay))`
-
 Miscellaneous:
 - In most cases, if DLAA is available, choosing DLAA (instead of DLSS) with the DLSSFG mod minimizes (but does not avoid) artifacts or ghosting in-game.
 - If your game suddenly crashes, install [HWiNFO](https://www.hwinfo.com/download/) and check that the resolution and your graphic settings ingame do not exceed your graphics card's VRAM.
