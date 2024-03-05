@@ -5,3 +5,5 @@ Tested nvngx.dll 0.90 without HDR
 drop the files to:
 
 `\TheThaumaturge\Binaries\Win64`
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
