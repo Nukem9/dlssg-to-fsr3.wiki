@@ -1,7 +1,4 @@
-Retains the weaknesses of the youth of FSR 3.0, but overall, it's acceptable considering the FPS gain.
+Even if Afterburner shows a 2-fold increase in FPS, in fact it is not felt, since frame generation conflicts with any upscaler method, at the moment the best option is DLAA + FG
 
-Best combo DLAA + DLSSG-to-FSR3 mod.
  
-  
-
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
