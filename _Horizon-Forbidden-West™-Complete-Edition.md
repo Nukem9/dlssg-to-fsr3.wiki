@@ -1,0 +1,1 @@
+Retains the remnants of the youth of FSR 3.0 but overall it's acceptable considering the FPS gain.
