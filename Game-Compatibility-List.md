@@ -30,7 +30,7 @@ Miscellaneous:
 | Ghostrunner 2               | 0.40183.400  | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
 | HITMAN 3                    | 3.170.1 | 0.60-0.80  | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | 1145908      | 0.41-0.90  | both methods  | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
-| Horizon Forbidden West Complete Edition   | 1.0.37.0 | 0.90        | nvngx.dll method      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Horizon-Forbidden-West%E2%84%A2-Complete-Edition) |
+| Horizon Forbidden West Complete Edition   | 1.0.37.0 | 0.90        | nvngx.dll method      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Horizon-Forbidden-West-Complete-Edition) |
 | ICARUS                      | REV. 2.13.118586-SHIPPING-HYPATIA | 0.70-0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/ICARUS) |
 | Lords of The Fallen (2023) | v1.1.430 | 0.70-0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Lords-of-The-Fallen) |
 | Jurassic World Evolution 2                      | 1.9.0  | 0.80 | DLSSTweaks method + Spoofer Injection | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Jurassic-World-Evolution-2) |
