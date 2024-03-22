@@ -1,4 +1,7 @@
-**Works perfectly fine** on  some machines, but some users are reporting:
+
+**Works perfectly fine** on  some machines, 
+
+but some users are reporting:
 
 `Even if Afterburner shows a 2-fold increase in FPS, in fact it is not felt, since frame generation conflicts with any upscaler method, DLAA and SMAA. `
 
