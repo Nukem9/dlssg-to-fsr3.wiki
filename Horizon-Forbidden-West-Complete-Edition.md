@@ -1,5 +1,5 @@
 
-**Works perfectly fine** on  some machines, 
+Works fine on  some machines, 
 
 but some users are reporting:
 
