@@ -8,5 +8,8 @@ but some users are reporting:
 `At the moment the best option is TAA + FG`
 
 `Or DLSS without FG`
+
+![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/3921ef45-a67b-4406-9263-f4c576970826)
+
  
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
