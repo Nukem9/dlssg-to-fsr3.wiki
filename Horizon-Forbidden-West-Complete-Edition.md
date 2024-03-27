@@ -9,7 +9,8 @@ but some users are reporting:
 
 `Or DLSS without FG`
 
-![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/3921ef45-a67b-4406-9263-f4c576970826)
+![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/f16b0d2c-5fb0-4ff8-9f59-6f456d86bf44)
+
 
  
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
