@@ -9,6 +9,8 @@ but also many users are reporting:
 
 `Or DLSS without FG`
 
+**To fix it you need to turn off afterburner**
+
 ![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/f16b0d2c-5fb0-4ff8-9f59-6f456d86bf44)
 
 
