@@ -9,10 +9,10 @@ but also many users are reporting:
 
 `Or DLSS without FG`
 
-**To fix it you need to turn off afterburner**
-
-![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/f16b0d2c-5fb0-4ff8-9f59-6f456d86bf44)
-
+**To fix it you need to turn off afterburner
+OR
+Turn off RTSS for Horizon**
+![image](https://github.com/Nukem9/dlssg-to-fsr3/assets/63660560/f9105c24-a172-4829-8308-17a5abe089a3)
 
  
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
