@@ -1,5 +1,5 @@
 
-Works fine on  some machines, 
+Works fine on machines without Afterburner/RTSS, 
 
 but also many users are reporting:
 
