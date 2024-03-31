@@ -1,4 +1,4 @@
-Using ASI Loader, PureDark mod and nukem9 mod
+Using ASI Loader, PureDark mod and dlss-to-fsr3 mod
 
 in the game turn on MSAA to avoid UI flickering
 
