@@ -2,7 +2,7 @@ These are my tests based on system with **AMD Ryzen 5800X3D** CPU, 16 GB of 3200
 
 Tests were performed in 2560x1440p resolution standing in some spot that is demanding on GPU. FPS value is live FPS reported by MSI Afterburner after some period given to stabilize. 
 
-In allmost all scenarios, you can actually expect a 2x FPS increase
+In 1080p in allmost all scenarios, you can actually expect a 2x FPS increase
 
 Cyberpunk 2077: all raster settings set to max. RT Ultra, DLSS Ray Reconstruction, DLSS Quality.
 | Option      | Value  |
