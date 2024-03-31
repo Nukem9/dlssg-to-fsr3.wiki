@@ -61,4 +61,4 @@ Miscellaneous:
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
-| GTA V                  | any  | ASI-Loader+PureDark+Nukem9 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/GTA-V) |
+| GTA V                  | 1.0.231.0 | ASI-Loader+PureDark+Nukem9 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/GTA-V) |
