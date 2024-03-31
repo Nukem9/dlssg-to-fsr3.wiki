@@ -61,4 +61,4 @@ Miscellaneous:
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
-| GTA V                  | any  | PureDark+Nukem9 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
+| GTA V                  | any  | PureDark + Nukem9 | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Elden-Ring) |
