@@ -57,6 +57,7 @@ Miscellaneous:
 | The Witcher 3 NextGen       | 4.04     | 0.60-0.90       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
 | Witchfire | | 0.90 | nvngx.dll method | ✅     | ❓ |  |
+| ARK:Survival Ascended | | 34.82 | version.dll method | ✅     | ❓ |  |
 
 <h1>Unofficial DLSSFG implementation</h1>
 
