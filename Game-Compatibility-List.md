@@ -17,6 +17,7 @@ Miscellaneous:
 | Game                        | Game version tested | Mod version | Mod install DLSSTweaks/Universal | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
 | 3DMark DLSS3 Benchmark        | 1.0.6.1      | 0.70-0.80         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
+| ARK:Survival Ascended | 34.82 | 0.90 | version.dll method | ✅     | ❓ |  |
 | A Plague Tale: Requiem      | 1.06     | 0.50-0.80    | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50-0.90        | both methods      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
 | Banishers Ghosts of new Eden  |1.3.10 | 0.90 | both methods | ✅     | ❓ | 
@@ -57,7 +58,6 @@ Miscellaneous:
 | The Witcher 3 NextGen       | 4.04     | 0.60-0.90       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
 | Witchfire | | 0.90 | nvngx.dll method | ✅     | ❓ |  |
-| ARK:Survival Ascended | 34.82 | 0.90 | version.dll method | ✅     | ❓ |  |
 
 <h1>Unofficial DLSSFG implementation</h1>
 
