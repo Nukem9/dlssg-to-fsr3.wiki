@@ -21,6 +21,7 @@ Miscellaneous:
 | A Plague Tale: Requiem      | 1.06     | 0.50-0.80    | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50-0.90        | both methods      | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
 | Banishers Ghosts of new Eden  |1.3.10 | 0.90 | both methods | ✅     | ❓ | 
+| Black Myth: Wukong | 1.0.7 | 0.100 | universal | ✅     | Unavailable | |
 | Bright Memory: Infinite |  BuildID 9703838   | 0.41-0.90         | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Bright-Memory:-Infinite) |
 | Cyberpunk 2077              | 1.61     | 0.50-0.90    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.81 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
