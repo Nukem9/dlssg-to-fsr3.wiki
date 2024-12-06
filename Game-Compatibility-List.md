@@ -52,7 +52,7 @@ Miscellaneous:
 | Smuta / Смута       |  1.0.0  |  0.90    | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Smuta-%D0%A1%D0%BC%D1%83%D1%82%D0%B0) |
 | Spider-Man Remastered       | v2.1012.0.0   | 0.50-0.90   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
 | Spider-Man: Miles Morales   | v1.1130.0.0  | 0.70-0.91  | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man:-Miles-Morales) |
-| S.T.A.L.K.E.R. 2    | 1.0.3     | 0.100       | universal  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/S.T.A.L.K.E.R.-2) |
+| S.T.A.L.K.E.R. 2    | 1.0.3     | 0.90 / 0.100       | universal  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/S.T.A.L.K.E.R.-2) |
 | STAR WARS Jedi: Survivor    | 7.5     | 0.60-0.80       | DLSSTweaks ini method  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/STAR-WARS-Jedi:-Survivor) |
 | Starfield                   | | 0.81-0.90         | both methods           | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Starfield) |
 | The Thaumaturge       |  70.100 | 0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Thaumaturge) |
