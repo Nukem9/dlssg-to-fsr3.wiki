@@ -9,6 +9,10 @@ However, if you use the DLSS to FSR3 mod, the lag is greatly reduced. It seems t
 
 
 
-- _**Issue and fix:**_
+- _**0.100 Issue and fix:**_
+
+On version 0.100
 
 If the image doubles, just go to the pause menu via ESC and then return to the game via ESC again.
+
+reported by players on version 0.90 there are no issues 
