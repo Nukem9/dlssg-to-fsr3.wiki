@@ -14,7 +14,7 @@ Miscellaneous:
   
 <h1>Official DLSSFG implementation</h1>
 
-| Game                        | Game version tested | Mod version | Mod install DLSSTweaks/Universal | FrameGen Works | Ingame HDR | Details                                   |
+| Game                        | Game version tested | Mod version tested | Mod install DLSSTweaks/Universal | FrameGen Works | Ingame HDR | Details                                   |
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
 | 3DMark DLSS3 Benchmark        | 1.0.6.1      | 0.70-0.80         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
 | ARK:Survival Ascended | 34.82 | 0.90 | version.dll method | ✅     | ❓ |  |
