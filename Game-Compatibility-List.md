@@ -26,7 +26,7 @@ Miscellaneous:
 | Cyberpunk 2077              | 1.61     | 0.50-0.90    | both methods           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.81 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
 | DESORDRE                    | 1.3.7  | 0.50-0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
-| Dragon's Dogma II|  | 0.90 | version.dll | ❌ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dragon's-Dogma-II) |
+| Dragon's Dogma II|  | 0.90 | version.dll | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dragon's-Dogma-II) |
 | Dying Light 2               | 1.14       | 0.90          | Universal, version.dll| ✅  | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
 | Forza Horizon 5 |xbox app/steam   | 0.90        | both methods                       | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 1.2 | 0.90 | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Fort-Solis) |
