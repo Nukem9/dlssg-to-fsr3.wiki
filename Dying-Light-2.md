@@ -4,8 +4,6 @@
 
 ingame HUD is doubling so we recommend to deactivate croshair in "Options > HUD"
 
-I just realized, in my case, the frame generation is activated when you put off instead of on in the options, so to speak, it's the other way around.
-
 ![image](https://i.ibb.co/VWBK2Hf/image.png)
 
 
