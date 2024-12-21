@@ -16,7 +16,7 @@ looks like on 1.1.0 AMD FG wasfixed
 
 - _**0.100 Issue and fix:**_
 
-On version 0.100
+On dlss-to-fsr3 0.100
 
 If the image doubles, just go to the pause menu via ESC and then return to the game via ESC again.
 
