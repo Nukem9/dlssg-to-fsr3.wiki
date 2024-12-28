@@ -1,3 +1,9 @@
-Doesn't work because the game uses Vulkan render and the first version 0.100 with Vulkan support is still in the experimental stage.
+use DLSS to FSR 0.110 from October 
+https://drive.google.com/file/d/17BEDIAWCdvSo_JQ5QpXjkL8fMCaUMKHy/view
 
-`Added extremely experimental support for Vulkan. Expect artifacts and disocclusion issues.`
+Edit your TheGreatCircleConfig.local (Savegames folder in Windows) file:
+
+r_streamlineDLSSGMode “0” 
+rt_pathtracingEnabled “0” 
+
+before launching.
