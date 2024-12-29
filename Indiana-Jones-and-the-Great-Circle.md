@@ -1,7 +1,7 @@
-use DLSS to FSR **0.110** from **October** 
+1. Use DLSS to FSR **0.110** from **October**. Download from here:
 https://drive.google.com/file/d/17BEDIAWCdvSo_JQ5QpXjkL8fMCaUMKHy/view
 
-Edit your TheGreatCircleConfig.local file (Savegames folder in Windows):
+2. Edit your TheGreatCircleConfig.local file (Savegames folder in Windows):
 
 `r_streamlineDLSSGMode “0” `
 
@@ -9,9 +9,9 @@ Edit your TheGreatCircleConfig.local file (Savegames folder in Windows):
 
 before launching.
 
-Lock FPS **INGAME **to half of your monitor's refresh rate (to lock 144 to 72). That will fix the latency issue.
+3. Lock FPS **INGAME **to half of your monitor's refresh rate (to lock 144 to 72). That will fix the latency issue.
 
-
+-----------------------------------------------------------------------------
 Issue not fixed yet
 - first person weapon ghosting
 
