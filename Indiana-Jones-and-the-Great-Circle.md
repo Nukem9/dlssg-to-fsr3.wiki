@@ -4,6 +4,7 @@ https://drive.google.com/file/d/17BEDIAWCdvSo_JQ5QpXjkL8fMCaUMKHy/view
 Edit your TheGreatCircleConfig.local file (Savegames folder in Windows):
 
 `r_streamlineDLSSGMode “0” `
+
 `rt_pathtracingEnabled “0” `
 
 before launching.
