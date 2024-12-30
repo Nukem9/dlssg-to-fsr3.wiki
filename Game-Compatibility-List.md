@@ -49,8 +49,7 @@ Miscellaneous:
 | Returnal        | April 25th Patch (11083317)   | 0.90       | universal, version.dll       | ✅ |   ❓  |  |
 | RoboCop - Rogue City        | Ptach #03 | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Sackboy: A Big Adventure        | March 30th Patch | 0.90 | universal, winhttp.dll | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Sackboy:-A-Big-Adventure) |
-| Silent Hill 2
-Remake    |   1.0.5  | 0.41       | version.dll  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Silent-Hill-2-Remake) |
+| Silent Hill 2 Remake | 1.0.5 | 0.110       | version.dll  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Silent-Hill-2-Remake) |
 | Slender: The Arrival    |     | 0.41       | DLSSTweaks ini method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Slender:-The-Arrival) |
 | Smuta / Смута       |  1.0.0  |  0.90    | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Smuta-%D0%A1%D0%BC%D1%83%D1%82%D0%B0) |
 | Spider-Man Remastered       | v2.1012.0.0   | 0.50-0.90   | both methods  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Spider%E2%80%90Man-Remastered) |
