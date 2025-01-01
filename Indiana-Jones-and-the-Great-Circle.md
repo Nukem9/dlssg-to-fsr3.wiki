@@ -1,5 +1,5 @@
 1. Use DLSS to FSR **0.110** from **October**. Download from here:
-https://drive.google.com/file/d/17BEDIAWCdvSo_JQ5QpXjkL8fMCaUMKHy/view
+https://drive.google.com/file/d/107BBlKRK5jcS_JMnCR9dCXTHGktj6F_f/view
 
 2. Edit your TheGreatCircleConfig.local file (Savegames folder in Windows):
 
