@@ -9,7 +9,7 @@ https://drive.google.com/file/d/107BBlKRK5jcS_JMnCR9dCXTHGktj6F_f/view
 
 before launching.
 
-3. If you lock the unlimited frame rate using RTSS, delays may occur, sp lock FPS **INGAME** to half of your monitor's refresh rate (72fps will give you 144). That will fix the latency issue.
+3. If you lock the unlimited frame rate using RTSS, delays may occur, so lock FPS **INGAME** to half of your monitor's refresh rate (72fps will give you 144). That will fix the latency issue.
 
 -----------------------------------------------------------------------------
 Issue not fixed yet
