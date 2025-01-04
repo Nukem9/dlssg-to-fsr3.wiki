@@ -44,6 +44,7 @@ Miscellaneous:
 | Marvel's Midnight Suns        | June 2023 Update   | 0.90       | universal, dbghelp.dll        | ✅ |   ✅  | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Marvel's-Midnight-Suns) |
 | Microsoft Flight Simulator 2020 | ❓   | ❓         | ❓                       | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Microsoft-Flight-Simulator-2020) |
 | Need for Speed Unbound | Vol 5 | 0.70-0.80     | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Need-for-Speed-Unbound) |
+| Portal RTX |   | 0.110         | nvngx.dll  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.90         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Remnant 2        | 400,313  | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Returnal        | April 25th Patch (11083317)   | 0.90       | universal, version.dll       | ✅ |   ❓  |  |
