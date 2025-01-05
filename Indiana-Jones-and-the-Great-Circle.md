@@ -12,7 +12,13 @@ before launching.
 3. If you lock the unlimited frame rate using RTSS, delays may occur, so lock FPS **INGAME** to half of your monitor's refresh rate (72fps will give you 144). That will fix the latency issue.
 
 -----------------------------------------------------------------------------
-Issue not fixed yet
-- first person weapon ghosting
+
+- Fixed first person weapon ghosting (0.110 january 2025 update)
+
+-----------------------------------------------------------------------------
+`OUTDATED`
+
+`Issue`
+`- first person weapon ghosting`
 
 ![image](https://github.com/user-attachments/assets/d239f927-af23-4107-9e5e-8c6ff66c90a4)
