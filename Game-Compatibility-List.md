@@ -20,6 +20,7 @@ Mod supports these filenames:
 * wininet.dll
 * winhttp.dll
 
+never change "dlssg_to_fsr3_amd_is_better.dll"
   
 <h1>Official DLSSFG implementation</h1>
 
