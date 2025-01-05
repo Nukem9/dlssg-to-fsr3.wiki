@@ -11,6 +11,15 @@ Miscellaneous:
 - In most cases, if DLAA is available, choosing DLAA (instead of DLSS) with the DLSSFG mod minimizes (but does not avoid) artifacts or ghosting in-game.
 - If your game suddenly crashes, install [HWiNFO](https://www.hwinfo.com/download/) and check that the resolution and your graphic settings ingame do not exceed your graphics card's VRAM.
   
+Mod supports these filenames:
+
+* dxgi.dll
+* dbghelp.dll
+* version.dll
+* winmm.dll
+* wininet.dll
+* winhttp.dll
+
   
 <h1>Official DLSSFG implementation</h1>
 
