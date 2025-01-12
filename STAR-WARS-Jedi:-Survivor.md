@@ -7,3 +7,5 @@ Example of distortion:
 [Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
 
 Using version 0.60 and dropping the files in the "Jedi Survivor\SwGame\Binaries\Win64" folder works. newer versions will cause the game to crash silently on startup
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
