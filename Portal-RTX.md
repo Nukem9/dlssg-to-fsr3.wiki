@@ -14,3 +14,5 @@ issues
 ![image](https://github.com/user-attachments/assets/5dc06850-4882-465e-abad-cb7134e68447)
 
 ![image](https://github.com/user-attachments/assets/884aeec1-533f-45ff-b564-4393e5dfddbc)
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
