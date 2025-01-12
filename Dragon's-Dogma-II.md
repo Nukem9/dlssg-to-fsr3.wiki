@@ -6,3 +6,5 @@ Mod works but with HUD flickering
 4. Copy **sl.interposer.dll**, **version.dll** and **dlssg_to_fsr3_amd_is_better.dll** to the game folder near the exe
 
 [VIDEO TUTORIAL](https://youtu.be/neNj5S7J0TM)
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
