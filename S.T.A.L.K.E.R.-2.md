@@ -21,3 +21,5 @@ On dlss-to-fsr3 0.100
 If the image doubles, just go to the pause menu via ESC and then return to the game via ESC again.
 
 reported by players on version 0.90 there are no issues 
+
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
