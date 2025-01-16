@@ -11,5 +11,6 @@ To enable dlss-to-fsr3 in the game, you need to install Optiscaler **0.7.7** and
 After this, you can enable frame generation in the game's settings.
 
 ![image](https://github.com/user-attachments/assets/3bce4ea7-f87b-436b-a17f-09b4cdd9b5df)
-![image](https://github.com/user-attachments/assets/2f9e7968-696f-476e-a50c-994a0954d851)
+![image](https://github.com/user-attachments/assets/693dd7f4-fc19-47f2-ac7f-7c1780362afa)
+
 
