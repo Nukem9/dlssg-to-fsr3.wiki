@@ -5,6 +5,7 @@ This issue was resolved by integrating the dlss-to-fsr3 mod into Optiscaler. Now
 To enable dlss-to-fsr3 in the game, you need to install Optiscaler **0.7.7 **and activate the DLSS-G mode in Optiscaler or via the ini file:
 
 `[DLSSG]`
+
 `DLSSGMod = true`
 
 After this, you can enable frame generation in the game's settings.
