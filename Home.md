@@ -4,10 +4,7 @@
 Here you can check what games were reported by users and what can you expect: 
 ### **[Compatibility List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)**
 --------------------------------------------------------------------------------
-### **[dlssg-to-fsr3 0.110 january 2025 build with FSR3.1 FG and early Vulkan support](https://drive.google.com/file/d/1BdSIpjjC5QnR8WWW8WQZxkedxJB4su9q/view?usp=sharing)**
-- nitec fixed camera values
 
---------------------------------------------------------------------------------
 
 ✅ - reported as working /❓- not reported or not possible to check (lack of HDR display etc) / ❌ - reported not working
   
