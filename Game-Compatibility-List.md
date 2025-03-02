@@ -35,7 +35,7 @@
 | Portal RTX | 14.03.2024  | 0.110         | nvngx.dll  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Portal-RTX) |
 | Ratchet & Clank: Rift Apart | v1.922  | 0.50-0.90         | DLSSTweaks ini method  | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ratchet-&-Clank:-Rift-Apart) |
 | Remnant 2        | 400,313  | 0.80 | nvngx.dll method | ✅ | ❓ |  |
-| Returnal        | April 25th Patch (11083317)   | 0.90       | universal, version.dll       | ✅ |   ❓  |  |
+| Returnal        | April 25th Patch (11083317)   | 0.122       | universal, version.dll       | ✅ |   ❓  |  |
 | RoboCop - Rogue City        | Ptach #03 | 0.80 | nvngx.dll method | ✅ | ❓ |  |
 | Sackboy: A Big Adventure        | March 30th Patch | 0.90 | universal, winhttp.dll | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Sackboy:-A-Big-Adventure) |
 | Silent Hill 2 Remake | 1.0.5 | 0.110       | version.dll  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Silent-Hill-2-Remake) |
