@@ -27,7 +27,7 @@
 
 4. **In-Game Settings**
    - Motion Blur: Full
-      - **Note:** Mod disables the Blur itself, but it is needed for getting motion vectors.
+      - **Note:** Mod disables the blur itself, but it is needed for getting motion vectors.
    - Anti-aliasing: SMAA 2TX
 
 ---
