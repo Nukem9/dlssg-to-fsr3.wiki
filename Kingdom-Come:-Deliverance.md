@@ -30,12 +30,12 @@
 ### **dlssg-to-fsr3 Installation:**
 
 1. **Download the [DLSS Tweaks Edition](https://www.nexusmods.com/site/mods/738?tab=files) of the mod:**
-   - Copy the downloaded files to the `Win64` folder.
+   - Copy the extracted files to the `Win64` folder.
 
 2. **Download [DLSSTweaks](https://github.com/emoose/DLSSTweaks/releases):**
    - Open the DLSSTweaks program, click `Copy to game folder...` and select the `Win64` folder.
    - When prompted for a name, name it `nvngx.dll`.
-   - **Optional:** Set the DLSS model to **K** for the transformer model.
+   - **Optional:** Set the DLSS model for each preset to **K** for the transformer model.
 
 3. **Configure `dlsstweaks.ini`:**
    - Open `dlsstweaks.ini` and remove the semicolon (`;`) before `nvngx_dlssg =`.
