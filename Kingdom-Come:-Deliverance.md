@@ -1,4 +1,4 @@
-### **Installation Guide (DLSSTweaks method)**
+### **Installation Guide (DLSSTweaks ini method)**
 
 **Pre-Requirements:**
 - Be a member of the PureDark Patreon and Discord.
