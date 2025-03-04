@@ -9,7 +9,7 @@
 
 1. **Download the KCD Mod:**
    - Visit the KCD downloads on Discord and download the mod.
-   - **Note:** Make sure that your live protection (Windows Defender or other antivirus) does not block the download.
+      - **Note:** Make sure that your live protection (Windows Defender or other antivirus) does not block the download.
 
 2. **Add Folder Exclusion in Windows Defender (To prevent the false flag):**
    - Open **PowerShell as Administrator**:
@@ -24,6 +24,11 @@
 
 3. **Extract the Mod:**
    - Extract the mod files to `C:\Program Files (x86)\Steam\steamapps\common\KingdomComeDeliverance\Bin\Win64`.
+
+4. **In-Game Settings**
+   - Motion Blur: Full
+      - **Note:** Mod disables the Blur itself, but it is needed for getting motion vectors.
+   - Anti-aliasing: SMAA 2TX
 
 ---
 
