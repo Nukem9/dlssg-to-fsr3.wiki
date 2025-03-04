@@ -20,7 +20,7 @@
      Add-MpPreference -ExclusionPath "C:\Program Files (x86)\Steam\steamapps\common\KingdomComeDeliverance\Bin\Win64"
      ```
 
-   *(Make sure to replace the path if your mod is located in a different folder.)*
+   *(Make sure to replace the path if your game is located in a different folder.)*
 
 3. **Extract the Mod:**
    - Extract the mod files to `C:\Program Files (x86)\Steam\steamapps\common\KingdomComeDeliverance\Bin\Win64`.
