@@ -72,3 +72,4 @@ To reduce the amount of HUD to decrease ghosting, install **Immersive HUD**:
      C:\Program Files (x86)\Steam\steamapps\common\KingdomComeDeliverance\Mods\zzz_hud\Data\
      ```
 
+[Return to Game List](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Game-Compatibility-List)
