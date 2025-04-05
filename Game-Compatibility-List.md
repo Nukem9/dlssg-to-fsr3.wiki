@@ -47,7 +47,7 @@
 | STAR WARS Jedi: Survivor    | 7.5     | 0.60-0.80       | DLSSTweaks ini method  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/STAR-WARS-Jedi:-Survivor) |
 | STAR WARS: Outlaws    | TU5.7764909     | 0.122       | version.dll  | ✅     | ✅ |  |
 | Starfield                   | | 0.81-0.90         | both methods           | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Starfield) |
-| The last of Us Part II | | 0.130         | optiscaler+nukem  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Last-of-Us-Part-II) |
+| The last of Us Part II | 1.0.10402 | 0.130  | optiscaler+nukem  | ✅  | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Last-of-Us-Part-II) |
 | The Thaumaturge       |  70.100 | 0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Thaumaturge) |
 | The Talos Principle 2       | 1.1.1 | 0.60-0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
 | The Witcher 3 NextGen       | 4.04     | 0.60-0.90       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
