@@ -10,6 +10,7 @@
 | Banishers Ghosts of new Eden  |1.3.10 | 0.90 | both methods | ✅     | ❓ | 
 | Black Myth: Wukong | 1.0.7 | 0.100 | universal | ✅     | Unavailable | |
 | Bright Memory: Infinite |  BuildID 9703838   | 0.41-0.90         | nvngx.dll method  | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Bright-Memory:-Infinite) |
+| Clair Obscur: Expedition 33 | v1.4.0 (Steam)     | 0.130    | dbghelp.dll           | ✅     | ❓    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Clair-Obscur:-Expedition-33) |
 | Cyberpunk 2077              | 2.2     | 0.110    | dbghelp.dll           | ✅     | ✅    | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Cyberpunk-2077) |
 | Deliver Us Mars             | newest (epic store)  | 0.81 | DLSSTweaks ini method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Deliver-Us-Mars) |
 | DESORDRE                    | 1.3.7  | 0.50-0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/DESORDRE) |
@@ -47,6 +48,7 @@
 | STAR WARS Jedi: Survivor    | 7.5     | 0.60-0.80       | DLSSTweaks ini method  | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/STAR-WARS-Jedi:-Survivor) |
 | STAR WARS: Outlaws    | TU5.7764909     | 0.122       | version.dll  | ✅     | ✅ |  |
 | Starfield                   | | 0.81-0.90         | both methods           | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Starfield) |
+| The Elder Scrolls IV: Oblivion Remastered | 1.2 (Steam) | 0.130         | version.dll           | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Elder-Scrolls-IV:-Oblivion-Remastered) |
 | The last of Us Part II | 1.0.10402 | 0.130  | optiscaler+nukem  | ✅  | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Last-of-Us-Part-II) |
 | The Thaumaturge       |  70.100 | 0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Thaumaturge) |
 | The Talos Principle 2       | 1.1.1 | 0.60-0.90  | nvngx.dll method | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Talos-Principle-2) |
