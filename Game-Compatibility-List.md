@@ -20,7 +20,8 @@
 | Forza Horizon 5 |xbox app/steam   | 0.90        | both methods                       | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 20241205 | 0.110 | version.dll  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Fort-Solis) |
 | Ghostrunner 2               | 0.40183.400  | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
-| Ghost of Tsushima               | Patch 7  | 0.122 | version.dll | ✅ | ✅ |  |
+| Ghost of Tsushima               | Patch 7  | 0.122 | version.dll | ✅ | ✅ | ❓ |
+| Half Sword               | Early Access 0.6  | 0.130 | universal | ✅ | 
 | HITMAN 3                    | 3.170.1 | 0.60-0.80  | nvngx.dll method | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/HITMAN-3) |
 | Hogwarts Legacy             | 1145908      | 0.41-0.90  | version.dll  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Hogwarts-Legacy) |
 | Horizon Forbidden West Complete Edition   | 1.0.37.0 | 0.90        | nvngx.dll method      | ❌     | ❌   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Horizon-Forbidden-West-Complete-Edition) |
