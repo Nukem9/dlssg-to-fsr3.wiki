@@ -57,7 +57,7 @@
 | The Witcher 3 NextGen       | 4.04     | 0.60-0.90       | both methods      | ✅     | ✅          | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/The-Witcher-3-NextGen) |
 | Warhammer 40000: Darktide   | 1.2.1763.0 (Xbox store) | 0.90 | nvngx.dll method | ✅     | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Warhammer-40000:-Darktide) |
 | Witchfire | | 0.90 | nvngx.dll method | ✅     | ❓ |  |
-
+| Resident Evil: Requiem | 21960597 | 0.130 | Universal - version.dll | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Resident-Evil:-Requiem) |
 <h1>Unofficial DLSSFG implementation</h1>
 
 | Game                        | Game Version | Mod version | Mod install | FrameGen Works | Ingame HDR | Details                                   |
