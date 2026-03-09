@@ -4,6 +4,7 @@
 |-----------------------------|---------|-------------|-------------|-------|------------|----------------------------------------------------------------------|
 | 3DMark DLSS3 Benchmark        | 1.0.6.1      | 0.70-0.80         | nvngx.dll method            | ❓     | Unavailable | [Click](https://github.com/Nukem9/dlssg-to-fsr3/issues/121) |
 | ARK:Survival Ascended | 34.82 | 0.90 | version.dll method | ✅     | ❓ |  |
+| Asetto Corsa Rally | 0.3.1 | 0.130 | version.dll method | ✅     | ❓ |  |
 | A Plague Tale: Requiem      | 1.06     | 0.50-0.80    | nvngx.dll method       | ✅     | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/A-Plague-Tale:-Requiem) |
 | Alan Wake 2                 | 1.0.13  | 0.50-0.90        | both methods | ✅     | ✅   | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Alan-Wake-2) |
 | Atomic Heart| 1.14.4.0  |0.110 Optiscaler 0.7.7| dxgi.dll| ✅ | | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Atomic-Heart) |
