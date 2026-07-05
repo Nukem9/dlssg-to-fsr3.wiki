@@ -18,7 +18,7 @@
 | Dragon's Dogma II|  | 0.90 | version.dll | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dragon's-Dogma-II) |
 | Dying Light 2               | 1.14       | 0.90          | Universal, version.dll| ✅  | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Dying-Light-2) |
 | Dying Light The Beast               | 1.4       | 0.130          | Universal, version.dll| ❌  | ❌ |  |
-| Forza Horizon 5 |xbox app/steam   | 0.90        | both methods                       | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
+| Forza Horizon 5/6 |xbox app/steam   | 0.90        | both methods                       | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Forza-Horizon-5) |
 | Fort Solis               | 20241205 | 0.110 | version.dll  | ✅ | ❓ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Fort-Solis) |
 | Ghostrunner 2               | 0.40183.400  | 0.90 | both methods | ✅ | ✅ | [Click](https://github.com/Nukem9/dlssg-to-fsr3/wiki/Ghostrunner-2) |
 | Ghost of Tsushima               | Patch 7  | 0.122 | version.dll | ✅ | ✅ | ❓ |
